@@ -1,0 +1,24 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+
+# Java and Maven build output
+target/
+
+# Node and Vite
+node_modules/
+dist/
+dist-ssr/
+
+# Logs
+logs/
+*.log

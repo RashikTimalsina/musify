@@ -1,0 +1,25 @@
+spring:
+  #MongoDB configuration
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/musifyapp
+
+  #FileUpload configuration
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+#Cloudinary configuration
+cloudinary:
+  cloud-name: ${CLOUDINARY_NAME}
+  api-key: ${CLOUDINARY_KEY}
+  api-secret: ${CLOUDINARY_SECRET}
+
+app:
+  jwt:
+    secret: ${JWT_SECRET_KEY}
+    expiration: ${JWT_KEY_EXPIRATION}
+
+
+
